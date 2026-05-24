@@ -1,0 +1,7 @@
+# Ignore QA and testing folders
+_qa_*
+_qa_*/
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
