@@ -2,6 +2,10 @@
 _qa_*
 _qa_*/
 
+# Ignore local agent/recon artifacts
+.ai-task/
+.understand-anything/
+
 # Ignore OS generated files
 .DS_Store
 Thumbs.db
